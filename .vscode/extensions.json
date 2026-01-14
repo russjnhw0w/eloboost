@@ -1,0 +1,12 @@
+{
+  "recommendations": [
+    "esbenp.prettier-vscode",
+    "dbaeumer.vscode-eslint",
+    "bradlc.vscode-tailwindcss",
+    "ms-vscode.vscode-typescript-next",
+    "ritwickdey.LiveServer",
+    "ms-vscode.makefile-tools",
+    "GitHub.copilot",
+    "ms-vscode.remote-explorer"
+  ]
+}
